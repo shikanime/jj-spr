@@ -32,4 +32,4 @@ A power tool for Jujutsu + GitHub workflows, bridging the gap between jj and Git
 - Require signed commits
 - Squash+rebase merge only
 
-*Directly integrates with jj's anonymous branch model*
+*Directly integrates with jj anonymous branch model*
